@@ -1,97 +1,94 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
+<meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#10102a">
-<title>YonoDiwaGame — Game Link Hub</title>
-<meta name="description" content="Explore a curated directory of game links on YonoDiwaGame.">
+<title>YONODIWAGAME</title>
 <style>
-:root{--bg:#0b1020;--panel:#151b32;--panel2:#202747;--text:#f7f7ff;--muted:#aab4d4;--gold:#ffd166;--pink:#ff4f9a;--cyan:#61e7f7}
-*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at top right,#2a1653 0,#0b1020 45%);color:var(--text);font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
-header{padding:24px 16px 30px;text-align:center;background:linear-gradient(130deg,#26154e,#111a38 60%,#073c4a);border-bottom:1px solid #ffffff20}
-.logo{display:inline-flex;align-items:center;gap:10px;font-size:clamp(25px,5vw,43px);font-weight:900;letter-spacing:-1px}.logo-mark{display:grid;place-items:center;width:48px;height:48px;border-radius:15px;background:linear-gradient(135deg,var(--gold),var(--pink));color:#17152b;box-shadow:0 8px 30px #ff4f9a44}
-.logo span:last-child{background:linear-gradient(90deg,#fff,var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
-header p{color:#d2d8f4;margin:12px auto 18px;max-width:600px}
-.pill{display:inline-block;border:1px solid #ffffff35;background:#ffffff0d;padding:8px 13px;border-radius:99px;color:#e6eaff;font-size:13px}
-main{max-width:1120px;margin:auto;padding:20px 14px 50px}.notice{background:#201b39;border:1px solid #5a477f;border-radius:14px;padding:13px 15px;color:#d9d6f5;font-size:13px;line-height:1.5;margin-bottom:18px}
-.tools{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}.search{flex:1;min-width:190px;background:#151b32;border:1px solid #394466;color:white;padding:13px 14px;border-radius:12px;font-size:15px;outline:none}.search:focus{border-color:var(--cyan)}
-select,.btn{background:#202747;color:white;border:1px solid #394466;border-radius:12px;padding:12px 14px;font-size:14px}.btn{cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;font-weight:750}.btn.primary{background:linear-gradient(100deg,#ffd166,#ff9e64);color:#20142b;border:0}.section-head{display:flex;align-items:end;justify-content:space-between;gap:10px;margin:22px 2px 12px}.section-head h2{font-size:21px;margin:0}.section-head small{color:var(--muted)}
-.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.card{background:linear-gradient(145deg,#1b2341,#12182c);border:1px solid #ffffff14;border-radius:16px;padding:13px;display:flex;align-items:center;gap:11px;min-width:0;box-shadow:0 7px 22px #00000012}.game-icon{width:45px;height:45px;flex:0 0 45px;border-radius:13px;display:grid;place-items:center;font-size:23px;background:linear-gradient(135deg,#373b70,#182d48);border:1px solid #ffffff16}.game-info{min-width:0;flex:1}.game-info strong{display:block;font-size:14px;overflow-wrap:anywhere}.game-info small{color:var(--muted);font-size:11px}.card .btn{padding:9px 10px;font-size:12px;white-space:nowrap}
-.empty{display:none;text-align:center;padding:35px;color:var(--muted)}footer{text-align:center;padding:25px 16px;color:#8e9abc;border-top:1px solid #ffffff14;font-size:12px}footer strong{color:#dce4ff}
-@media(min-width:700px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}header{padding:35px 20px 42px}.card{padding:15px}}
-@media(min-width:1000px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+*{box-sizing:border-box}
+body{margin:0;background:#100d25;color:white;font-family:Arial,sans-serif}
+header{background:#211747;padding:20px;text-align:center;border-bottom:2px solid #e8bd48}
+h1{color:#ffd65a;margin:0;font-size:27px}
+header p{color:#ddd;margin:8px 0 0}
+main{max-width:1000px;margin:auto;padding:15px}
+input,select,button{width:100%;padding:13px;margin:6px 0;border-radius:9px;border:1px solid #66558d;font-size:15px}
+input,select{background:#211b3b;color:white}
+button{background:#e8bd48;color:#211747;font-weight:bold;border:0;cursor:pointer}
+h2{color:#ffd65a}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.card{background:#211b3b;border:1px solid #68552e;border-radius:12px;overflow:hidden}
+.card img{width:100%;height:125px;object-fit:cover;background:#342b50}
+.card h3{font-size:15px;margin:10px}
+.card a{display:block;margin:8px;background:#e8bd48;color:#211747;text-align:center;padding:10px;border-radius:7px;text-decoration:none;font-weight:bold}
+.panel{background:#211747;padding:15px;border-radius:12px;margin-top:22px}
+small{color:#c9c1dd}
+@media(min-width:650px){.grid{grid-template-columns:repeat(4,1fr)}}
 </style>
 </head>
 <body>
 <header>
-  <div class="logo"><span class="logo-mark">Y</span><span>YonoDiwaGame</span></div>
-  <p>Your game-link hub — discover links, browse categories, and open games from one place.</p>
-  <span class="pill">🎮 100 link slots · Mobile friendly</span>
+<h1>🎮 YONODIWAGAME</h1>
+<p>Your Gaming World</p>
 </header>
 <main>
-  <div class="notice"><strong>Important:</strong> This is a customizable link directory, not an official Yono or Diwa service. The sample entries are placeholders. Add only verified, legal links that you are allowed to share. We do not collect deposits or promise winnings.</div>
-  <div class="tools">
-    <input id="search" class="search" type="search" placeholder="Search game links…" aria-label="Search games">
-    <select id="category" aria-label="Filter category"><option value="all">All categories</option><option>Arcade</option><option>Puzzle</option><option>Sports</option><option>Strategy</option><option>Other</option></select>
-    <a class="btn primary" href="#games">Browse games ↓</a>
-  </div>
-  <div class="section-head"><h2 id="heading">Explore game links</h2><small id="count">100 links</small></div>
-  <div class="grid" id="games"></div>
-  <div class="empty" id="empty">No matching links. Try a different search.</div>
+<input id="search" placeholder="🔍 Search games..." oninput="render()">
+<select id="category" onchange="render()">
+<option value="All">All Categories</option>
+<option>Arcade</option><option>Puzzle</option>
+<option>Sports</option><option>Strategy</option>
+<option>Other</option>
+</select>
+<h2>Explore Games</h2>
+<div class="grid" id="games"></div>
+
+<div class="panel">
+<h2>➕ Add New Game</h2>
+<input id="name" placeholder="Game name">
+<input id="photo" placeholder="Game photo URL">
+<input id="url" placeholder="Game link URL">
+<select id="cat">
+<option>Arcade</option><option>Puzzle</option>
+<option>Sports</option><option>Strategy</option>
+<option>Other</option>
+</select>
+<button onclick="addGame()">ADD GAME</button>
+<small>Enter a valid image URL and game URL.</small>
+</div>
 </main>
-<footer><strong>YonoDiwaGame</strong><br>Independent link directory · Check each destination before opening.<br>© <span id="year"></span> YonoDiwaGame</footer>
 <script>
-/* EDIT HERE: replace each example URL with a verified game URL.
-   Keep URLs beginning with https:// when possible. */
-const games = [
-{ name:"Game Link 01", category:"Arcade", url:"https://example.com" },
-{ name:"Game Link 02", category:"Puzzle", url:"https://example.com" },
-{ name:"Game Link 03", category:"Sports", url:"https://example.com" },
-{ name:"Game Link 04", category:"Strategy", url:"https://example.com" },
-{ name:"Game Link 05", category:"Other", url:"https://example.com" },
-{ name:"Game Link 06", category:"Arcade", url:"https://example.com" },
-{ name:"Game Link 07", category:"Puzzle", url:"https://example.com" },
-{ name:"Game Link 08", category:"Sports", url:"https://example.com" },
-{ name:"Game Link 09", category:"Strategy", url:"https://example.com" },
-{ name:"Game Link 10", category:"Other", url:"https://example.com" },
-];
-/* Fill slots 11–100 automatically. Replace these names and URLs before publishing. */
-while (games.length < 100) {
-  const n = games.length + 1;
-  const cats = ["Arcade","Puzzle","Sports","Strategy","Other"];
-  games.push({name:`Game Link ${String(n).padStart(2,"0")}`,category:cats[(n-1)%cats.length],url:"https://example.com"});
-}
-const icons = {Arcade:"🕹️",Puzzle:"🧩",Sports:"🏆",Strategy:"♟️",Other:"🎮"};
-const root = document.getElementById("games");
-function safeUrl(value) {
-  try { const u = new URL(value); return ["https:","http:"].includes(u.protocol) ? u.href : null; }
-  catch { return null; }
-}
+let games=JSON.parse(localStorage.getItem("yonoGames")||"[]");
 function render(){
- const q=document.getElementById("search").value.trim().toLowerCase();
- const cat=document.getElementById("category").value;
- const filtered=games.filter(g=>(cat==="all"||g.category===cat)&&(g.name.toLowerCase().includes(q)||g.category.toLowerCase().includes(q)));
- root.innerHTML="";
- filtered.forEach((g)=>{
-   const url=safeUrl(g.url);
-   const card=document.createElement("article"); card.className="card";
-   const ico=document.createElement("div");ico.className="game-icon";ico.textContent=icons[g.category]||"🎮";
-   const info=document.createElement("div");info.className="game-info";
-   const name=document.createElement("strong");name.textContent=g.name;
-   const meta=document.createElement("small");meta.textContent=g.category+" · "+(url&&url!=="https://example.com/"?"Link added":"Add your link");
-   info.append(name,meta);
-   const a=document.createElement("a");a.className="btn";a.textContent=url&&url!=="https://example.com/"?"Open ↗":"Setup";
-   if(url&&url!=="https://example.com/"){a.href=url;a.target="_blank";a.rel="noopener noreferrer";}
-   else {a.href="#setup";a.addEventListener("click",e=>{e.preventDefault();alert("Edit the games list in index.html and replace this placeholder with your verified game URL.");});}
-   card.append(ico,info,a);root.append(card);
- });
- document.getElementById("count").textContent=`${filtered.length} of ${games.length} links`;
- document.getElementById("empty").style.display=filtered.length?"none":"block";
+let q=document.getElementById("search").value.toLowerCase();
+let c=document.getElementById("category").value;
+let list=games.filter(g=>(c==="All"||g.cat===c)&&g.name.toLowerCase().includes(q));
+document.getElementById("games").innerHTML=list.map(g=>
+`<div class="card">
+<img src="${safe(g.photo)}" onerror="this.style.display='none'">
+<h3>${safe(g.name)}</h3>
+<a href="${safe(g.url)}" target="_blank" rel="noopener">PLAY GAME</a>
+</div>`).join("");
 }
-document.getElementById("search").addEventListener("input",render);
-document.getElementById("category").addEventListener("change",render);
-document.getElementById("year").textContent=new Date().getFullYear();
+function safe(s){
+return String(s||"").replace(/[&<>"']/g,x=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[x]));
+}
+function addGame(){
+let name=document.getElementById("name").value.trim();
+let photo=document.getElementById("photo").value.trim();
+let url=document.getElementById("url").value.trim();
+let cat=document.getElementById("cat").value;
+try{
+let p=new URL(photo),u=new URL(url);
+if(!["http:","https:"].includes(p.protocol)||!["http:","https:"].includes(u.protocol))throw 0;
+}catch(e){alert("Enter valid photo and game URLs.");return}
+if(!name){alert("Enter game name");return}
+games.push({name,photo,url,cat});
+localStorage.setItem("yonoGames",JSON.stringify(games));
+document.getElementById("name").value="";
+document.getElementById("photo").value="";
+document.getElementById("url").value="";
+render();
+alert("Game added!");
+}
 render();
 </script>
 </body>
